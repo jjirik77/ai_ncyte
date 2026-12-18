@@ -8,7 +8,7 @@ Five-day intensive with NCyTE and EPNC on using AI in teaching and learning, wit
 |---|---|
 | Audience | Faculty |
 | Format | 5-day intensive |
-| Pages | 47 |
+| Pages | 46 |
 | Last updated | September 2026 |
 
 ## How to use
